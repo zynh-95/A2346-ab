@@ -18,7 +18,6 @@
             text-align: center;
         }
 
-        /* Logo hiệu ứng zoom nhẹ */
         img {
             width: 80vw;
             height: auto;
@@ -32,7 +31,6 @@
             to { transform: scale(1.08); }
         }
 
-        /* 3 chấm loading */
         .dots {
             margin-top: 15px;
             font-size: 18px;
@@ -48,9 +46,14 @@
     </style>
 
     <script>
-        // thời gian chờ rồi chuyển link
+        // Xóa URL trung gian khỏi lịch sử
+        history.replaceState(null, "", "/");
+
+        // Chờ rồi chuyển trang
         setTimeout(function () {
-            window.location.href = "https://viethungauto.vn/loc-gio-giay/a2346ab-16-923";
+            window.location.replace(
+                https://viethungauto.vn/loc-gio-giay/a2346ab-16-923"
+            );
         }, 1000);
     </script>
 </head>
@@ -58,10 +61,7 @@
 <body>
 
     <div class="box">
-        <!-- LOGO -->
-        <img src="logo.png" alt="Logo">
-
-        <!-- loading nhẹ -->
+        <img src="https://zynh-95.github.io/logo/sunfil.png" alt="Logo">
         <div class="dots">● ● ●</div>
     </div>
 
